@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мәселені Хабарлау | AQL-QALA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><span>AQL-QALA</span><span class="logo-badge">Report</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Басты бет</a></li>
+            <li><a href="parking.html">Тұрақ</a></li>
+            <li><a href="traffic.html">Көлік</a></li>
+            <li><a href="security.html">Қауіпсіздік</a></li>
+            <li><a href="report.html" class="active">Мәселе</a></li>
+        </ul>
+    </nav>
+    <main class="container">
+        <h2>🚨 Қалалық ақау туралы хабарлау</h2>
+        <div class="grid-2">
+            <div class="card">
+                <form id="report-form">
+                    <div class="form-group"><label>Санат</label><select id="cat" class="input"><option>Жол шұңқыры</option><option>Жарық жоқ</option></select></div>
+                    <div class="form-group"><label>Мекенжай</label><input type="text" id="addr" class="input" placeholder="Мысалы: Абай 44" required></div>
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Жіберу</button>
+                </form>
+            </div>
+            <div class="card">
+                <h3>Түскен өтінімдер</h3>
+                <div id="issues-list"></div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
